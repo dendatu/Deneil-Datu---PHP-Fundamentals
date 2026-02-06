@@ -23,7 +23,7 @@
         textarea {
             width: 450px;
             height: 300px;
-            background-color: #cbb59b; 
+            background-color: #f2ddc4; 
             font-size: 20px;
         }
         button {

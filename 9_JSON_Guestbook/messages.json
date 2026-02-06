@@ -3,5 +3,10 @@
         "name": "Deneil Datu",
         "message": "This is a sample message.\r\n",
         "date": "February 05, 2026 09:49 AM"
+    },
+    {
+        "name": "Juan Dela Cruz",
+        "message": "Hi! This is another sample message.",
+        "date": "February 06, 2026 05:41 AM"
     }
 ]

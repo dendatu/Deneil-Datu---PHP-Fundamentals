@@ -20,7 +20,7 @@
             font-size: 25px;
         }
         .output{
-            background-color: #cbb59b;
+            background-color: #f2ddc4; 
             width: 300px;
             margin: auto;
             padding: 20px;

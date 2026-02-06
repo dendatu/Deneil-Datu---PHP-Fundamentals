@@ -28,7 +28,7 @@ if ($_SERVER["REQUEST_METHOD"] != "POST") {
             padding: 20px;
             border-radius: 10px;
             font-family: Arial;
-            background-color: #eaba84;
+            background-color: #f0d1ae;
             margin-right: auto;
             margin-left: auto;
         }
